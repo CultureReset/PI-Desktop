@@ -1,11 +1,19 @@
-> **CultureReset fork of [vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop).** Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** LGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/vastsa/PI-Desktop).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop)** (default branch `main`). Upstream describes itself as: Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `c6709b7` (2026-09-22). Upstream `main` now has 3534 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** LGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/vastsa/PI-Desktop).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `89d0476` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
